@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakan Kiran | Portfolio</title>
+    <style>
+        /* --- GENERAL SETTINGS --- */
+        body { margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; background-color: #f3f4f6; color: #333; }
+        
+        /* --- NAVIGATION --- */
+        nav { background-color: #111827; padding: 1.5rem 2rem; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .logo { color: white; font-size: 1.5rem; font-weight: bold; letter-spacing: 1px; }
+        .menuler a { color: #e5e7eb; text-decoration: none; margin-left: 25px; transition: 0.3s; font-size: 1rem; }
+        .menuler a:hover { color: #3b82f6; }
+
+        /* --- HEADER --- */
+        header { 
+            text-align: center; 
+            padding: 100px 20px; 
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); 
+            color: white; 
+        }
+        header h1 { font-size: 3.5rem; margin: 10px 0; }
+        header .unvan { 
+            font-size: 1.4rem; 
+            font-weight: 500; 
+            letter-spacing: 0.5px; 
+            margin-top: 10px;
+            color: #bfdbfe; 
+        }
+        header .sosyal-link { color: white; text-decoration: underline; opacity: 0.8; font-size: 0.9rem; margin-top: 15px; display: block;}
+
+        /* PROFILE PHOTO */
+        .profil-foto {
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            border: 5px solid rgba(255,255,255,0.3);
+            object-fit: cover;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+            margin-bottom: 20px;
+        }
+
+        /* --- CONTAINER --- */
+        .container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+
+        .bolum { 
+            background: white; 
+            border-radius: 15px; 
+            padding: 40px; 
+            margin-bottom: 40px; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05); 
+            position: relative;
+            top: -50px; 
+        }
+
+        h2.baslik { 
+            font-size: 2rem; 
+            color: #111827; 
+            border-left: 5px solid #2563eb; 
+            padding-left: 15px; 
+            margin-bottom: 30px; 
+        }
+
+        /* --- EXPERIENCE & EDUCATION ITEMS --- */
+        .deneyim { margin-bottom: 30px; padding-bottom: 20px; border-bottom: 1px solid #eee; }
+        .deneyim:last-child { border-bottom: none; }
+        
+        .tarih { 
+            background-color: #eff6ff; 
+            color: #2563eb; 
+            padding: 5px 10px; 
+            border-radius: 5px; 
+            font-weight: bold; 
+            font-size: 0.85rem; 
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        
+        .is-basligi { font-size: 1.3rem; font-weight: bold; color: #1f2937; margin: 5px 0; }
+        .sirket { font-size: 1.1rem; color: #4b5563; font-weight: 500; margin-bottom: 10px; }
+        .aciklama { color: #6b7280; line-height: 1.6; font-size: 0.95rem; }
+
+        /* --- GRID LAYOUT --- */
+        .grid-kutusu { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+        .liste li { margin-bottom: 12px; color: #374151; font-size: 1rem; }
+        
+        /* --- BLOG CARDS --- */
+        .kategori-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; margin-top: 20px; }
+        .kategori-kart { 
+            background: #f9fafb; 
+            padding: 20px; 
+            border-radius: 10px; 
+            text-align: center; 
+            border: 1px solid #e5e7eb; 
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        .kategori-kart:hover { background: #eff6ff; border-color: #bfdbfe; transform: translateY(-3px); }
+        .ikon { font-size: 2rem; display: block; margin-bottom: 5px; }
+        .kategori-kart h4 { margin: 0; color: #374151; font-size: 0.9rem; }
+
+        /* --- FOOTER --- */
+        footer { text-align: center; color: #9ca3af; padding: 40px; margin-top: 20px; border-top: 1px solid #e5e7eb; }
+        
+        /* MOBILE RESPONSIVE */
+        @media (max-width: 768px) {
+            .grid-kutusu { grid-template-columns: 1fr; }
+            header h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Hakan.Code</div>
+        <div class="menuler">
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header>
+        <img src="hakan.jpg" alt="Hakan Kiran" class="profil-foto">
+        <h1>Hakan Kiran</h1>
+        <div class="unvan">
+            Mid-Level Full Stack Developer & AI Specialist<br>
+            <span style="font-size: 1rem; opacity: 0.8; font-weight: normal;">MBA | Sales Executive | Team Leader</span>
+        </div>
+        <a href="mailto:hakankiranduf@gmail.com" class="sosyal-link">hakankiranduf@gmail.com</a>
+        <div style="margin-top: 10px; font-size: 0.9rem;">📍 Izmir / Turkey</div>
+    </header>
+
+    <div class="container">
+        
+        <div id="experience" class="bolum">
+            <h2 class="baslik">Professional Experience</h2>
+
+            <div class="deneyim">
+                <span class="tarih">Jan 2025 - Present</span>
+                <div class="is-basligi">Sales Executive | Customer Support Specialist</div>
+                <div class="sirket">Deutsche Telekom (Homeoffice)</div>
+                <p class="aciklama">Promoting and upselling high-speed fiber technology. Converting leads into loyal customers through persuasive communication and technical needs analysis.</p>
+            </div>
+
+            <div class="deneyim">
+                <span class="tarih">Sep 2022 - Jan 2025</span>
+                <div class="is-basligi">Customer Consultant & Trainer</div>
+                <div class="sirket">Lufthansa Airlines (Frankfurt)</div>
+                <p class="aciklama">Troubleshooting customer complaints, managing VIP customers using Miles & More programs. Tools: Casper, Sabre, Amadeus, Oneres.</p>
+            </div>
+
+            <div class="deneyim">
+                <span class="tarih">Jul 2023 - Jul 2024</span>
+                <div class="is-basligi">Team Leader</div>
+                <div class="sirket">Martigo.com (Travel Agency) - Remote</div>
+                <p class="aciklama">Led a remote team of customer service consultants to achieve monthly performance targets. Utilized CRM tools like Zendesk and Salesforce.</p>
+            </div>
+
+            <div class="deneyim">
+                <span class="tarih">Sep 2021 - Sep 2022</span>
+                <div class="is-basligi">Customer Service Manager</div>
+                <div class="sirket">United Call Center (Budapest/Hungary)</div>
+                <p class="aciklama">Implemented training programs that improved team efficiency by 40%. Developed cross-departmental strategies and set comprehensive objectives.</p>
+            </div>
+
+            <div class="deneyim">
+                <span class="tarih">Aug 2019 - Aug 2021</span>
+                <div class="is-basligi">General Manager</div>
+                <div class="sirket">Plenium Restaurant (Hannover, Germany)</div>
+                <p class="aciklama">Led operations, reducing operational costs by 15% while increasing profitability. Implemented KPIs to track business performance.</p>
+            </div>
+
+            <div class="deneyim">
+                <span class="tarih">Dec 2017 - Jul 2019</span>
+                <div class="is-basligi">General Manager</div>
+                <div class="sirket">Shell (Hannover, Germany)</div>
+                <p class="aciklama">Led daily operations across multiple departments. Mentored cross-functional teams, fostering collaboration and driving performance.</p>
+            </div>
+
+            <div class="deneyim">
+                <span class="tarih">Nov 2016 - Aug 2021</span>
+                <div class="is-basligi">Sales Manager (Seasonal / Freelance)</div>
+                <div class="sirket">Harmak Ziraat (Berlin/Munich/Hannover)</div>
+                <p class="aciklama">Managed business exhibitions, studied competitor strategies, and pushed warm leads toward final negotiations.</p>
+            </div>
+        </div>
+
+        <div id="education" class="bolum">
+            <h2 class="baslik">Education & Certifications</h2>
+            
+            <div class="deneyim">
+                <div class="is-basligi">International ISO 27001:2022 Lead Auditor</div>
+                <div class="sirket">Istanbul Kent University</div>
+                <span class="tarih">Jun 2023 - Jun 2024</span>
+                <p class="aciklama">Mastered information security management systems practices in compliance with ISO standards.</p>
+            </div>
+
+            <div class="deneyim">
+                <div class="is-basligi">Master of Business Administration (MBA)</div>
+                <div class="sirket">FOM University, Cologne / Germany</div>
+                <span class="tarih">Sep 2019 - Jun 2022</span>
+                <p class="aciklama">Specialization: Sales Management, Marketing, Business Strategy.</p>
+            </div>
+
+            <div class="deneyim">
+                <div class="is-basligi">Associate Value Specialist Program</div>
+                <div class="sirket">San Diego University for Integrative Studies, USA</div>
+                <span class="tarih">Feb 2015 - Dec 2015</span>
+                <p class="aciklama">Focusing on cost reduction and quality improvement methodologies.</p>
+            </div>
+
+            <div class="deneyim">
+                <div class="is-basligi">Bachelor of Science - Business Engineering</div>
+                <div class="sirket">University of Dunaujvaros, Hungary</div>
+                <span class="tarih">Sep 2010 - Jan 2015</span>
+            </div>
+
+            <div class="deneyim">
+                <div class="is-basligi">Exchange Program - Business Management</div>
+                <div class="sirket">Institute Politecnico de Braganca, Portugal</div>
+                <span class="tarih">Sep 2012 - Jul 2013</span>
+            </div>
+        </div>
+
+        <div class="bolum grid-kutusu">
+            <div>
+                <h2 class="baslik">Skills & Expertise</h2>
+                <ul class="liste">
+                    <li>🤖 <strong>AI & Tech:</strong> AI Integration, Prompt Engineering</li>
+                    <li>💻 <strong>Full Stack:</strong> HTML5, CSS3, JavaScript, VS Code</li>
+                    <li>🚀 <strong>Leadership:</strong> Strategic Planning, Team Management</li>
+                    <li>🌍 <strong>Languages:</strong> Turkish (Native), German, English</li>
+                    <li>📊 <strong>Tools:</strong> Salesforce, Zendesk, Amadeus, Sabre</li>
+                </ul>
+            </div>
+
+            <div>
+                <h2 class="baslik">Interests</h2>
+                <div class="kategori-grid">
+                    <div class="kategori-kart"><span class="ikon">🏛️</span><h4>Philosophy</h4></div>
+                    <div class="kategori-kart"><span class="ikon">🧠</span><h4>Psychology</h4></div>
+                    <div class="kategori-kart"><span class="ikon">📜</span><h4>History</h4></div>
+                    <div class="kategori-kart"><span class="ikon">🎬</span><h4>Movies</h4></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer id="contact">
+        <p>© 2025 Hakan Kiran. All Rights Reserved.</p>
+        <p style="font-size: 0.8rem; opacity: 0.7;">Powered by VS Code & AI</p>
+    </footer>
+
+</body>
+</html>
